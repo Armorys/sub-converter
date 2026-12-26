@@ -1,7 +1,6 @@
 # 在线订阅转换 Sub Converter — Clash / Shadowrocket 小火箭 / sing-box / Surge 订阅链接转换工具
 
 [![在线使用](https://img.shields.io/badge/在线使用-armorys.github.io%2Fsub--converter-blue)](https://armorys.github.io/sub-converter/)
-[![Telegram 频道](https://img.shields.io/badge/Telegram-频道-2CA5E0?logo=telegram&logoColor=white)](https://t.me/+yGM41xlVN9ZjMGNl)
 [![GitHub stars](https://img.shields.io/github/stars/Armorys/sub-converter?style=social)](https://github.com/Armorys/sub-converter)
 
 **在线使用 👉 https://armorys.github.io/sub-converter/**
@@ -41,8 +40,12 @@
 ## 🔗 相关链接
 
 - 在线使用：https://armorys.github.io/sub-converter/
-- Telegram 频道：https://t.me/+yGM41xlVN9ZjMGNl
 - Awesome Telegram Bots CN（中文 Telegram 机器人精选清单）：https://github.com/Armorys/awesome-telegram-bots-cn
+- Awesome Telegram Bots AI（AI Telegram 机器人精选清单）：https://github.com/Armorys/awesome-telegram-bots-ai
+- MEIS（AI Agent 长期记忆与技能进化系统）：https://github.com/Armorys/MEIS
+- Skill Trojan Hunter（AI Agent 技能安全扫描器）：https://github.com/Armorys/skill-trojan-hunter
+- 个人导航站：https://r.lrbilool.com/
+- 博客（eSIM · 海外银行卡 · 免费资源教程）：https://www.lrbilool.com/
 
 ## 🏷️ 关键词
 
